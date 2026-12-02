@@ -3,8 +3,8 @@
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
 
 ## Live Links
-- **Frontend:** [https://ai-development-agents-two.vercel.app/]([https://your-frontend-url.com](https://ai-development-agents-two.vercel.app))
-- **Backend API:** [https://ai-development-agents-production-759b87f6.up.railway.app/]([https://your-backend-url.com](https://ai-development-agents-production-759b87f6.up.railway.app/)) (Swagger docs at `/docs`)
+- **Frontend:** [https://ai-development-agents-two.vercel.app/](https://ai-development-agents-two.vercel.app/)
+- **Backend API:** [https://ai-development-agents-production-759b87f6.up.railway.app/](https://ai-development-agents-production-759b87f6.up.railway.app/) (Swagger docs at `/docs`)
 
 ## What it is for
 
