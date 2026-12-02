@@ -2,7 +2,7 @@
 
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
 
-![Dashboard](C:\Users\Arham\Documents\Final_project\AI-Development-Team\ai-development-team-agent\images\frontendsnipt.png)
+![Dashboard](images/frontendsnipt.png)
 
 ## Live Links
 - **Frontend:** [https://ai-development-agents-two.vercel.app/](https://ai-development-agents-two.vercel.app/)
